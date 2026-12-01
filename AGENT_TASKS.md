@@ -4,7 +4,7 @@
 - Site : https://ferdinaelectro1.github.io/ (HTML/CSS/JS statique, hébergé sur GitHub Pages).
 - Propriétaire : ATI Tchaa-Sousso Ferdinand, étudiant en électronique, Cotonou (Bénin).
 - Objectif : candidature à la bourse CSC pour un **master à l'UESTC**, School of Automation Engineering, major **Instrument Science and Technology**.
-- Public visé : évaluateurs CSC et professeurs chinois. Le site doit être **clair, sérieux, technique, et disponible en français ET en anglais**.
+- Public visé : évaluateurs CSC et professeurs chinois. Le site doit être **clair, sérieux, technique, et disponible en anglais**.
 - Le propriétaire connaît peu le web : garde le code simple, lisible, sans framework lourd, et explique brièvement chaque changement.
 
 ## Règles impératives
@@ -15,7 +15,7 @@
 5. Travaille tâche par tâche, dans l'ordre ci-dessous, et attends ma validation entre les tâches 3 et 4.
 
 ## Tâche 1 : Nettoyer les restes du template
-- Remplacer « plus de X années d'expérience » par une formulation sans chiffre inventé, ou par `[À REMPLIR PAR FERDINAND]`.
+- Remplacer « plus de X années d'expérience » par une formulation sans chiffre inventé, ou par `5 ans`.
 - Remplacer le texte alternatif de la photo (`alt="Votre Nom"`) par `alt="Portrait de Ferdinand ATI"`.
 - Réécrire la meta description (elle parle de « tutoriels Arduino », ce qui est faux) :
   > Portfolio de Ferdinand ATI : instrument de mesure USB (oscilloscope Qt/QML), systèmes embarqués, émulateur AVR en Rust, noyau préemptif. Candidat master Instrument Science and Technology.
