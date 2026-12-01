@@ -4,39 +4,43 @@
 
 const PROJETS = [
   {
-    id: "surveillance-environnementale",
-    titre: "Environmental Monitoring System",
-    description: "An autonomous IoT device that measures temperature, humidity, and air quality while transmitting data in real time.",
-    image: "https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80",
-    tags: ["ESP32", "Sensors", "IoT"],
-    date: "March 2025",
+    id: "usb-oscilloscope",
+    titre: "USB Oscilloscope",
+    description: "A USB measurement instrument with a Qt/QML interface for data acquisition, visualization, and triggering.",
+    image: "logo_ferdinaelectro.png",
+    tags: ["Instrumentation", "Qt / QML", "USB"],
     lien: ""
   },
   {
-    id: "controleur-moteur",
-    titre: "Stepper Motor Controller",
-    description: "A high-precision stepper motor controller with an intuitive interface and Bluetooth connectivity.",
-    image: "https://images.unsplash.com/photo-1550009158-9ebf69173e03?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80",
-    tags: ["STM32", "Motor Drivers", "Bluetooth"],
-    date: "January 2025",
+    id: "avr-emulator-rust",
+    titre: "AVR Emulator in Rust",
+    description: "An AVR microcontroller emulator written in Rust for exploring processor behavior and low-level execution.",
+    image: "logo_ferdinaelectro.png",
+    tags: ["Rust", "AVR", "Emulation"],
     lien: ""
   },
   {
-    id: "alimentation-labo",
-    titre: "Programmable Laboratory Power Supply",
-    description: "A 0-30 V / 5 A power supply with digital control, protection, and parameter storage.",
-    image: "https://images.unsplash.com/photo-1556911220-ef412aeaedc0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1228&q=80",
-    tags: ["Power Supplies", "Microcontrollers", "TFT Interface"],
-    date: "November 2024",
+    id: "preemptive-kernel",
+    titre: "Preemptive Kernel",
+    description: "A C, C++, and assembly project exploring preemptive scheduling and low-level system behavior.",
+    image: "logo_ferdinaelectro.png",
+    tags: ["C", "C++", "Assembly", "Kernel"],
     lien: ""
   },
   {
-    id: "station-meteo",
-    titre: "Smart Weather Station",
-    description: "An autonomous device that measures weather conditions, provides local forecasts, and stores measurement history.",
-    image: "https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80",
-    tags: ["Sensors", "OLED Display", "Solar Power"],
-    date: "September 2024",
+    id: "embedded-drivers",
+    titre: "Embedded I2C and USB Drivers",
+    description: "Low-level embedded drivers for I2C and USB communication.",
+    image: "logo_ferdinaelectro.png",
+    tags: ["Embedded Systems", "I2C", "USB"],
+    lien: ""
+  },
+  {
+    id: "raspberry-pi-imager",
+    titre: "Raspberry Pi Imager Contributions",
+    description: "Open-source contributions to the Raspberry Pi Imager project.",
+    image: "logo_ferdinaelectro.png",
+    tags: ["Open Source", "Raspberry Pi"],
     lien: ""
   }
 ];
