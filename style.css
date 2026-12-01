@@ -229,14 +229,23 @@ section {
 
 .profile-img {
     flex: 1;
+    max-width: 280px;
+    width: 100%;
     border-radius: 20px;
     overflow: hidden;
     box-shadow: 0 15px 30px rgba(0,0,0,0.15);
 }
 
+.profile-img picture {
+    display: block;
+    width: 100%;
+}
+
 .profile-img img {
     width: 100%;
     height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
     display: block;
     transition: transform 0.5s;
 }
@@ -642,6 +651,11 @@ footer {
 
     .section-header h2 {
         font-size: 2rem;
+    }
+
+    .profile-img {
+        max-width: min(280px, 75vw);
+        max-height: 60vh;
     }
 
     .back-to-top {
