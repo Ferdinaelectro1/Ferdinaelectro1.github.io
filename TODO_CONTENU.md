@@ -15,3 +15,6 @@
 - Embedded drivers: platform, peripherals, transfer modes, and tested devices
 - Raspberry Pi Imager: pull request links and source links
 - Google Drive synchronizer: confirm whether it should remain as a one-line “Other projects” entry
+- Study objective: professor names and research areas
+- Study objective: connection between Ferdinand's projects and UESTC research
+- CV: provide separate French and English PDF versions
