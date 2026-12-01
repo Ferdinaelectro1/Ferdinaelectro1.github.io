@@ -26,12 +26,12 @@ document.addEventListener('DOMContentLoaded', function () {
     const article = document.getElementById('article');
     const titleEl = document.getElementById('projectTitle');
 
-    // --- Projet introuvable ---------------------------------------------
+    // --- Project not found ---------------------------------------------
     if (!projet) {
-        titleEl.textContent = "Projet introuvable";
+        titleEl.textContent = "Project not found";
         article.innerHTML = `
-            <p>Désolé, ce projet n'existe pas ou l'adresse est incorrecte.</p>
-            <p><a href="index.html#realisations">← Revenir à la liste des projets</a></p>`;
+            <p>Sorry, this project does not exist or the address is incorrect.</p>
+            <p><a href="index.html#projects">← Back to the project list</a></p>`;
         return;
     }
 
@@ -57,7 +57,7 @@ document.addEventListener('DOMContentLoaded', function () {
     if (projet.lien) {
         document.getElementById('articleFooter').innerHTML = `
             <a class="btn btn-outline-dark" href="${projet.lien}" target="_blank" rel="noopener">
-                <i class="fas fa-external-link-alt"></i> Voir le projet en ligne
+                <i class="fas fa-external-link-alt"></i> View project online
             </a>`;
     }
 
@@ -73,7 +73,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
     fetch(cheminMd)
         .then(reponse => {
-            if (!reponse.ok) throw new Error('Fichier introuvable : ' + cheminMd);
+            if (!reponse.ok) throw new Error('File not found : ' + cheminMd);
             return reponse.text();
         })
         .then(markdown => {
@@ -103,9 +103,9 @@ document.addEventListener('DOMContentLoaded', function () {
         })
         .catch(() => {
             article.innerHTML = `
-                <p>Le contenu de ce projet n'a pas encore été rédigé.</p>
-                <p style="color:#95a5a6">Pour l'ajouter, crée le fichier
-                <code>projets/contenu/${projet.id}.md</code> et écris ton article dedans.</p>`;
+                <p>The content for this project has not been written yet.</p>
+                <p style="color:#95a5a6">To add it, create the file
+                <code>projets/contenu/${projet.id}.md</code> and write the article inside it.</p>`;
         });
 
 
@@ -137,18 +137,18 @@ document.addEventListener('DOMContentLoaded', function () {
     function messageServeurLocal() {
         return `
             <div class="notice">
-                <h3><i class="fas fa-info-circle"></i> Presque prêt !</h3>
-                <p>Pour lire le contenu détaillé des projets sur ton ordinateur, il faut
-                lancer un petit serveur local (le navigateur bloque la lecture des fichiers
-                quand on ouvre la page en double-clic).</p>
-                <p><strong>C'est très simple :</strong></p>
+                <h3><i class="fas fa-info-circle"></i> Almost ready!</h3>
+                <p>To read the detailed project content on your computer, you need
+                to run a small local server (the browser blocks file reads
+                when the page is opened by double-clicking).</p>
+                <p><strong>It is very simple:</strong></p>
                 <ol>
-                    <li>Double-clique sur le fichier <code>demarrer-le-site.sh</code>
-                    (ou lance <code>python3 -m http.server</code> dans le dossier du site).</li>
-                    <li>Ouvre ton navigateur à l'adresse <code>http://localhost:8000</code></li>
+                    <li>Double-click the file <code>demarrer-le-site.sh</code>
+                    (or run <code>python3 -m http.server</code> inside the website folder).</li>
+                    <li>Open your browser at <code>http://localhost:8000</code></li>
                 </ol>
-                <p>👉 Une fois ton site publié sur Internet (GitHub Pages...), tout fonctionne
-                automatiquement, sans rien faire.</p>
+                <p>👉 Once your website is published online (GitHub Pages...), everything works
+                automatically, without any extra setup.</p>
             </div>`;
     }
 });

@@ -1,34 +1,29 @@
-## Présentation du projet
+## Project Overview
 
-Une **alimentation de laboratoire programmable** délivrant de **0 à 30 V** et jusqu'à **5 A**,
-avec réglage numérique, affichage sur écran TFT et plusieurs protections intégrées.
+A programmable **laboratory power supply** delivering **0 to 30 V** and up to **5 A**, with digital adjustment, a TFT display, and multiple built-in protections.
 
-C'est un outil indispensable sur un établi d'électronique : elle permet d'alimenter et de
-tester n'importe quel montage en toute sécurité.
+It is an essential tool on an electronics bench: it can safely power and test electronic circuits.
 
-## Fonctionnalités principales
+## Main Features
 
-- Réglage numérique précis de la tension et du courant
-- Affichage en temps réel (tension, courant, puissance) sur écran TFT
-- Limitation de courant réglable (protection des montages)
-- Protection contre les courts-circuits et la surchauffe
-- Mémorisation des derniers réglages
+- Precise digital adjustment of voltage and current
+- Real-time display of voltage, current, and power on a TFT screen
+- Adjustable current limit to protect connected circuits
+- Automatic protection against short circuits and overloads
+- Storage of the latest settings
 
-## Matériel utilisé
+## Components Used
 
-| Composant           | Rôle                              |
-|---------------------|-----------------------------------|
-| Microcontrôleur     | Contrôle et affichage             |
-| Convertisseur DC-DC | Régulation de la tension          |
-| Écran TFT           | Interface utilisateur             |
-| Shunt de mesure     | Mesure du courant                 |
+| Component | Role |
+|---|---|
+| Microcontroller | Control and display |
+| DC-DC converter | Voltage regulation |
+| TFT screen | User interface |
 
-## Sécurité
+## Safety
 
-La protection est essentielle : dès qu'un court-circuit ou un dépassement de courant est
-détecté, la sortie est coupée automatiquement pour protéger le matériel connecté.
+Protection is essential: when a short circuit or current overload is detected, the output is automatically switched off to protect the connected equipment.
 
-## Résultat
+## Result
 
-L'alimentation est stable, précise et sûre. Elle remplace avantageusement une alimentation
-du commerce, pour une fraction du prix.
+The power supply provides stable output and a clear, practical interface for laboratory use.

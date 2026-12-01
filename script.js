@@ -33,14 +33,14 @@ document.addEventListener('DOMContentLoaded', function () {
 
         card.innerHTML = `
             <div class="project-img">
-                <img src="${cheminImage(projet.image)}" alt="${projet.titre || 'Projet'}"
+                <img src="${cheminImage(projet.image)}" alt="${projet.titre || 'Project'}"
                      loading="lazy" onerror="this.onerror=null;this.src='${IMAGE_FALLBACK}'">
             </div>
             <div class="project-info">
-                <h3>${projet.titre || 'Projet sans titre'}</h3>
+                <h3>${projet.titre || 'Untitled project'}</h3>
                 <p>${projet.description || ''}</p>
                 <div class="project-tags">${tagsHTML}</div>
-                <span class="project-link">Lire la suite <i class="fas fa-arrow-right"></i></span>
+                <span class="project-link">Read more <i class="fas fa-arrow-right"></i></span>
             </div>`;
         return card;
     }
@@ -51,7 +51,7 @@ document.addEventListener('DOMContentLoaded', function () {
         grid.innerHTML = '';
 
         if (!Array.isArray(liste) || liste.length === 0) {
-            grid.innerHTML = `<p class="projects-empty">Aucun projet à afficher pour le moment.</p>`;
+            grid.innerHTML = `<p class="projects-empty">No projects to display at the moment.</p>`;
             return;
         }
         liste.forEach(projet => grid.appendChild(creerCarte(projet)));
@@ -65,9 +65,9 @@ document.addEventListener('DOMContentLoaded', function () {
         const tags = new Set();
         liste.forEach(p => (p.tags || []).forEach(t => tags.add(t)));
 
-        const boutons = ['Tous', ...Array.from(tags).sort((a, b) => a.localeCompare(b, 'fr'))];
+        const boutons = ['All', ...Array.from(tags).sort((a, b) => a.localeCompare(b, 'en'))];
         filterBar.innerHTML = boutons
-            .map((t, i) => `<button class="filter-btn${i === 0 ? ' active' : ''}" data-filter="${i === 0 ? 'tous' : t.toLowerCase()}">${t}</button>`)
+            .map((t, i) => `<button class="filter-btn${i === 0 ? ' active' : ''}" data-filter="${i === 0 ? 'all' : t.toLowerCase()}">${t}</button>`)
             .join('');
 
         filterBar.addEventListener('click', function (e) {
@@ -79,7 +79,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
             const filtre = btn.dataset.filter;
             grid.querySelectorAll('.project-card').forEach(card => {
-                const match = filtre === 'tous' || card.dataset.tags.split('|').includes(filtre);
+                const match = filtre === 'all' || card.dataset.tags.split('|').includes(filtre);
                 card.style.display = match ? '' : 'none';
             });
         });
@@ -142,7 +142,7 @@ document.addEventListener('DOMContentLoaded', function () {
             const labelBtn = button.innerText;
 
             button.disabled = true;
-            button.innerText = 'Envoi en cours...';
+            button.innerText = 'Sending...';
 
             try {
                 const response = await fetch(this.action, {
@@ -153,8 +153,8 @@ document.addEventListener('DOMContentLoaded', function () {
 
                 if (response.ok) {
                     Swal.fire({
-                        title: 'Message envoyé !',
-                        text: 'Merci Mr/Mme, Ferdinand vous répondra dès que possible.',
+                        title: 'Message sent!',
+                        text: 'Thank you. Ferdinand will reply as soon as possible.',
                         icon: 'success',
                         confirmButtonColor: '#3498db',
                         background: '#ffffff',
@@ -163,16 +163,16 @@ document.addEventListener('DOMContentLoaded', function () {
                     contactForm.reset();
                 } else {
                     Swal.fire({
-                        title: 'Erreur',
-                        text: 'Une petite panne technique... Réessayez dans un instant.',
+                        title: 'Error',
+                        text: 'A small technical issue occurred. Please try again shortly.',
                         icon: 'error',
                         confirmButtonColor: '#e74c3c'
                     });
                 }
             } catch (error) {
                 Swal.fire({
-                    title: 'Connexion perdue',
-                    text: 'Vérifiez votre connexion internet avant de renvoyer.',
+                    title: 'Connection lost',
+                    text: 'Please check your internet connection before trying again.',
                     icon: 'warning',
                     confirmButtonColor: '#f39c12'
                 });

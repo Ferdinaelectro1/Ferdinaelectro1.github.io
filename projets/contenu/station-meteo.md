@@ -1,34 +1,31 @@
-## Présentation du projet
+## Project Overview
 
-Cette **station météo intelligente** mesure les conditions météorologiques locales,
-affiche les informations sur un écran OLED et conserve un historique des données.
+This **smart weather station** measures local weather conditions, displays the information on an OLED screen, and keeps a history of measurements.
 
-Autonome grâce à l'**énergie solaire**, elle peut être installée en extérieur et
-fonctionner sans intervention.
+Powered by **solar energy**, it can be installed outdoors and operate without intervention.
 
-## Fonctionnalités principales
+## Main Features
 
-- Mesure de la température, de l'humidité et de la pression
-- Affichage clair sur écran OLED
-- Historique des mesures
-- Prédictions météo locales simples (tendance de la pression)
-- Alimentation autonome par panneau solaire
+- Temperature, humidity, and pressure measurements
+- Clear display on an OLED screen
+- Measurement history
+- Simple local weather forecasts based on pressure trends
+- Autonomous operation through a solar panel
 
-## Matériel utilisé
+## Components Used
 
-- Microcontrôleur basse consommation
-- Capteur **BME280** (température, humidité, pression)
-- Écran **OLED** 128x64
-- Panneau solaire + batterie
+- Low-power microcontroller
+- **BME280** sensor (temperature, humidity, and pressure)
+- **128x64 OLED** display
+- Solar panel and battery
 
-## Le principe des prévisions
+## How the Forecasts Work
 
-La station observe l'évolution de la **pression atmosphérique** :
+The station monitors changes in **atmospheric pressure**:
 
-- Pression qui **monte** → temps qui s'améliore ☀️
-- Pression qui **descend** → risque de pluie 🌧️
+- Rising pressure → improving weather ☀️
+- Falling pressure → chance of rain 🌧️
 
-## Résultat
+## Result
 
-Une petite station fiable et totalement autonome, parfaite pour suivre la météo de
-son jardin au quotidien.
+This is a reliable and fully autonomous station, ideal for monitoring the weather in a garden or around a home.

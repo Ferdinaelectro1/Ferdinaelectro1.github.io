@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Découvrez des projets électroniques simples, tutoriels Arduino, astuces techniques et plus encore avec FerdinaElectro.">
-    <title>ATI Ferdinand - Électronicien Professionnel</title>
+    <meta name="description" content="Discover simple electronics projects, Arduino tutorials, technical tips, and more with FerdinaElectro.">
+    <title>ATI Ferdinand - Professional Electronics Engineer</title>
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
@@ -13,81 +13,76 @@
     <!-- Navigation -->
     <nav>
         <div class="container nav-container">
-            <a href="#accueil" class="logo">ATI Ferdinand</a>
-            <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+            <a href="#home" class="logo">ATI Ferdinand</a>
+            <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
                 <i class="fas fa-bars"></i>
             </button>
             <ul class="nav-links" id="navLinks">
-                <li><a href="#accueil">Accueil</a></li>
-                <li><a href="#apropos">À propos</a></li>
-                <li><a href="#realisations">Réalisations</a></li>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </div>
     </nav>
 
     <!-- Hero Section -->
-    <section id="accueil" class="hero">
+    <section id="home" class="hero">
         <div class="container">
             <div class="hero-content">
-                <h1>Électronicien Passionné & Créateur d'Innovations</h1>
-                <p>Conception, développement et mise en œuvre de solutions électroniques innovantes pour répondre aux défis technologiques d'aujourd'hui et de demain.</p>
+                <h1>Passionate Electronics Engineer & Innovation Creator</h1>
+                <p>Designing, developing, and building innovative electronic solutions to meet today's and tomorrow's technological challenges.</p>
                 <div class="hero-btns">
-                    <a href="#realisations" class="btn btn-primary">Voir mes réalisations</a>
-                    <a href="#contact" class="btn btn-outline">Me contacter</a>
+                    <a href="#projects" class="btn btn-primary">View my projects</a>
+                    <a href="#contact" class="btn btn-outline">Contact me</a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- À propos -->
-    <section id="apropos">
+    <!-- About -->
+    <section id="about">
         <div class="container">
             <div class="section-header">
-                <h2>À propos de moi</h2>
-                <p>Découvrez mon parcours, mes compétences et ma passion pour l'électronique</p>
+                <h2>About me</h2>
+                <p>Discover my background, skills, and passion for electronics</p>
             </div>
             <div class="about-content reveal">
                 <div class="profile-img">
-                    <!-- Remplacez par votre photo -->
-                    <img src="images/me.jpg" alt="Votre Nom">
+                    <img src="images/me.jpg" alt="ATI Ferdinand">
                 </div>
                 <div class="about-text">
-                    <h3>Bonjour, je suis ATI Tchaa-Sousso Ferdinand</h3>
-                    <p>Électronicien passionné avec plus de X années d'expérience dans la conception et la réalisation de systèmes électroniques complexes. Mon expertise couvre un large éventail de domaines, des circuits analogiques aux systèmes embarqués, en passant par la programmation de microcontrôleurs et la conception de PCB.</p>
-                    <p>Je suis constamment à la recherche de nouveaux défis technologiques et j'aime partager mes connaissances avec la communauté des makers et des ingénieurs.</p>
-                    
-                    <h4>Mes compétences</h4>
+                    <h3>Hello, I'm ATI Tchaa-Sousso Ferdinand</h3>
+                    <p>A passionate electronics engineer with more than X years of experience designing and building complex electronic systems. My expertise covers a wide range of fields, from analog circuits to embedded systems, including microcontroller programming and PCB design.</p>
+                    <p>I am always looking for new technological challenges and enjoy sharing my knowledge with the maker and engineering community.</p>
+
+                    <h4>My skills</h4>
                     <div class="skills">
-                        <span class="skill">Conception de circuits</span>
-                        <span class="skill">Microcontrôleurs (Arduino, ESP32, PIC)</span>
-                        <span class="skill">Programmation C/C++</span>
-                        <span class="skill">Design PCB (KiCad, Eagle)</span>
-                        <span class="skill">Systèmes embarqués</span>
-                        <span class="skill">Traitement du signal</span>
-                        <span class="skill">Instrumentation électronique</span>
-                        <span class="skill">Dépannage électronique</span>
+                        <span class="skill">Circuit Design</span>
+                        <span class="skill">Microcontrollers (Arduino, ESP32, PIC)</span>
+                        <span class="skill">C/C++ Programming</span>
+                        <span class="skill">PCB Design (KiCad, Eagle)</span>
+                        <span class="skill">Embedded Systems</span>
+                        <span class="skill">Signal Processing</span>
+                        <span class="skill">Electronic Instrumentation</span>
+                        <span class="skill">Electronic Troubleshooting</span>
                     </div>
-                    
-                    <!-- Ajoutez votre CV ici -->
-                    <a href="utils/ATIFerdinandCV2.pdf" download="CV_ATI_Ferdinand.pdf" class="btn btn-primary" style="margin-top: 30px;">Télécharger mon CV</a>
+
+                    <a href="utils/ATIFerdinandCV2.pdf" download="CV_ATI_Ferdinand.pdf" class="btn btn-primary" style="margin-top: 30px;">Download my CV</a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Réalisations -->
-    <section id="realisations" style="background-color: #f1f5f9;">
+    <!-- Projects -->
+    <section id="projects" style="background-color: #f1f5f9;">
         <div class="container">
             <div class="section-header">
-                <h2>Mes réalisations</h2>
-                <p>Découvrez mes projets électroniques les plus significatifs</p>
+                <h2>My projects</h2>
+                <p>Discover my most significant electronics projects</p>
             </div>
-            
-            <!-- Barre de filtres (générée automatiquement depuis les tags) -->
-            <div class="projects-filter" id="projectsFilter"></div>
 
-            <!-- La galerie se remplit automatiquement depuis projets/projets.js -->
+            <div class="projects-filter" id="projectsFilter"></div>
             <div class="projects-grid" id="projectsGrid"></div>
         </div>
     </section>
@@ -96,18 +91,18 @@
     <section id="contact" class="contact-section">
         <div class="container">
             <div class="section-header">
-                <h2>Contactez-moi</h2>
-                <p>Vous avez un projet ou une question ? N'hésitez pas à me contacter</p>
+                <h2>Contact me</h2>
+                <p>Have a project or a question? Feel free to get in touch</p>
             </div>
-            
+
             <div class="contact-container reveal">
                 <div class="contact-info">
-                    <h3>Informations de contact</h3>
-                    
+                    <h3>Contact information</h3>
+
                     <div class="contact-details">
                         <div class="contact-item">
                             <i class="fas fa-map-marker-alt"></i>
-                            <span>Cotonou, Bénin</span>
+                            <span>Cotonou, Benin</span>
                         </div>
                         <div class="contact-item">
                             <i class="fas fa-envelope"></i>
@@ -118,35 +113,35 @@
                             <span>+229 53005087</span>
                         </div>
                     </div>
-                    
-                    <h3 style="margin-top: 30px;">Suivez-moi</h3>
+
+                    <h3 style="margin-top: 30px;">Follow me</h3>
                     <div class="social-links">
-                        <a href="https://github.com/Ferdinaelectro1" target="_blank"><i class="fab fa-github"></i></a>
-                        <a href="https://www.linkedin.com/in/ati-ferdinand-76ba3728b/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
-                        <a href="https://x.com/AtiFerdinand" target="_blank"><i class="fab fa-twitter"></i></a>
-                        <a href="https://www.youtube.com/@TchaasoussoFerdinandATI" target="_blank"><i class="fab fa-youtube"></i></a>
+                        <a href="https://github.com/Ferdinaelectro1" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/ati-ferdinand-76ba3728b/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://x.com/AtiFerdinand" target="_blank" aria-label="X"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.youtube.com/@TchaasoussoFerdinandATI" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
                     </div>
                 </div>
-                
+
                 <div class="contact-form">
                     <form id="contactForm" action="https://formspree.io/f/xpqkboye" method="POST">
                         <div class="form-group">
-                            <label for="name">Nom</label>
-                            <input type="text" id="name" name="name" class="form-control" placeholder="Votre nom" required>
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" class="form-control" placeholder="Your name" required>
                         </div>
                         <div class="form-group">
                             <label for="email">Email</label>
-                            <input type="email" id="email" name="_replyto" class="form-control" placeholder="Votre email" required>
+                            <input type="email" id="email" name="_replyto" class="form-control" placeholder="Your email" required>
                         </div>
                         <div class="form-group">
-                            <label for="subject">Sujet</label>
-                            <input type="text" id="subject" name="subject" class="form-control" placeholder="Sujet de votre message">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" class="form-control" placeholder="Subject of your message">
                         </div>
                         <div class="form-group">
                             <label for="message">Message</label>
-                            <textarea id="message" name="message" class="form-control" placeholder="Votre message" required></textarea>
+                            <textarea id="message" name="message" class="form-control" placeholder="Your message" required></textarea>
                         </div>
-                        <button type="submit" class="btn btn-primary">Envoyer le message</button>
+                        <button type="submit" class="btn btn-primary">Send message</button>
                     </form>
                 </div>
             </div>
@@ -158,16 +153,16 @@
         <div class="container">
             <div class="footer-content">
                 <div class="footer-logo">Ferdinand</div>
-                <p>Électronicien passionné - Créateur d'innovations</p>
+                <p>Passionate electronics engineer - Innovation creator</p>
                 <div class="copyright">
-                    &copy; <span id="year">2025</span> Ferdinand. Tous droits réservés.
+                    &copy; <span id="year">2025</span> Ferdinand. All rights reserved.
                 </div>
             </div>
         </div>
     </footer>
 
     <!-- Bouton retour en haut -->
-    <button id="backToTop" class="back-to-top" aria-label="Revenir en haut">
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
         <i class="fas fa-arrow-up"></i>
     </button>
 

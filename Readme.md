@@ -1,3 +1,7 @@
-# Ceci est mon site Web où vous pouvez me connaître plus
+# My Website
 
-## Je vous présente mes réalisations sur ce site
+This is my personal website, where you can learn more about me and explore my projects.
+
+## Projects
+
+The website presents my electronics projects and their technical details.

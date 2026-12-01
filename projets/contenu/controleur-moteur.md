@@ -1,35 +1,31 @@
-## Présentation du projet
+## Project Overview
 
-Ce contrôleur pilote des **moteurs pas-à-pas** avec une grande précision, tout en offrant
-une interface utilisateur simple et une commande à distance par **Bluetooth**.
+This controller drives **stepper motors** with high precision while providing a simple user interface and remote control through **Bluetooth**.
 
-Il a été pensé pour des applications de positionnement fin, comme une petite machine
-CNC ou un banc de test motorisé.
+It was designed for fine-positioning applications, such as a small CNC machine or a motorized test bench.
 
-## Fonctionnalités principales
+## Main Features
 
-- Contrôle précis de la vitesse et de la position
-- Interface de commande par Bluetooth (smartphone)
-- Accélération et décélération progressives (rampes)
-- Protection contre la surchauffe du driver
+- Precise speed and position control
+- Bluetooth command interface for a smartphone
+- Smooth acceleration and deceleration ramps
+- Protection against motor-driver overheating
 
-## Matériel utilisé
+## Components Used
 
-- Microcontrôleur **STM32**
-- Driver de moteur **A4988 / DRV8825**
-- Module **Bluetooth HC-05**
-- Moteur pas-à-pas NEMA 17
+- **STM32** microcontroller
+- **A4988 / DRV8825** motor driver
+- **HC-05** Bluetooth module
+- NEMA 17 stepper motor
 
-## Comment ça marche ?
+## How It Works
 
-Le microcontrôleur génère des impulsions dont la fréquence détermine la vitesse de
-rotation du moteur. Une rampe d'accélération évite les à-coups au démarrage.
+The microcontroller generates pulses whose frequency determines the motor's rotation speed. Acceleration ramps prevent abrupt starts.
 
-1. L'utilisateur envoie une commande depuis son téléphone
-2. Le STM32 calcule la trajectoire (rampe)
-3. Le driver alimente les bobines du moteur
+1. The user sends a command from a phone
+2. The STM32 calculates the trajectory and acceleration ramp
+3. The driver energizes the motor coils
 
-## Résultat
+## Result
 
-Le contrôleur atteint une résolution de positionnement très fine et fonctionne
-silencieusement grâce au micro-pas. Le pilotage Bluetooth rend son usage très pratique.
+The controller achieves very fine positioning resolution and operates quietly thanks to micro-stepping. Bluetooth control makes it convenient to use.

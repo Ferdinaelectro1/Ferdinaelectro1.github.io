@@ -1,32 +1,29 @@
-## Présentation du projet
+## Project Overview
 
-Ce système de surveillance environnementale est un dispositif **IoT autonome**
-capable de mesurer en continu la **température**, l'**humidité** et la **qualité de l'air**,
-puis d'envoyer ces données en temps réel vers une interface de suivi.
+This environmental monitoring system is an autonomous **IoT device** that continuously measures **temperature**, **humidity**, and **air quality**, then sends the measurements in real time to a monitoring interface.
 
-L'objectif était de concevoir un appareil compact, à faible consommation, capable de
-fonctionner plusieurs semaines sur batterie.
+The goal was to create a compact, low-power device capable of running for several weeks on battery power.
 
-## Fonctionnalités principales
+## Main Features
 
-- Mesure de la température et de l'humidité (capteur DHT22)
-- Mesure de la qualité de l'air (capteur MQ-135)
-- Transmission des données par Wi-Fi vers un tableau de bord
-- Mode veille profonde pour économiser la batterie
-- Alerte automatique lorsqu'un seuil est dépassé
+- Temperature and humidity measurement with a DHT22 sensor
+- Air-quality measurement with an MQ-135 sensor
+- Data transmission over Wi-Fi to a dashboard
+- Deep-sleep mode to save battery power
+- Automatic alerts when a threshold is exceeded
 
-## Matériel utilisé
+## Components Used
 
-| Composant        | Rôle                                  |
-|------------------|---------------------------------------|
-| ESP32            | Microcontrôleur + Wi-Fi               |
-| DHT22            | Température et humidité               |
-| MQ-135           | Qualité de l'air                      |
-| Batterie Li-Ion  | Alimentation autonome                 |
+| Component | Role |
+|---|---|
+| ESP32 | Microcontroller and Wi-Fi |
+| DHT22 | Temperature and humidity |
+| MQ-135 | Air quality |
+| Li-ion battery | Autonomous power supply |
 
-## Un extrait du code (ESP32 / C++)
+## ESP32 / C++ Code Sample
 
-Voici la boucle principale qui lit les capteurs puis envoie les mesures :
+The main loop reads the sensors and sends the measurements:
 
 ```cpp
 #include <WiFi.h>
@@ -40,29 +37,29 @@ DHT dht(DHTPIN, DHTTYPE);
 void setup() {
     Serial.begin(115200);
     dht.begin();
-    WiFi.begin("MonReseau", "MotDePasse");
+    WiFi.begin("MyNetwork", "MyPassword");
 }
 
 void loop() {
     float temperature = dht.readTemperature();
-    float humidite    = dht.readHumidity();
+    float humidity = dht.readHumidity();
 
-    if (isnan(temperature) || isnan(humidite)) {
-        Serial.println("Erreur de lecture du capteur !");
+    if (isnan(temperature) || isnan(humidity)) {
+        Serial.println("Sensor reading error!");
         return;
     }
 
-    Serial.printf("Temp: %.1f°C  |  Humidité: %.1f%%\n", temperature, humidite);
-    envoyerDonnees(temperature, humidite);
+    Serial.printf("Temp: %.1f°C | Humidity: %.1f%%
+", temperature, humidity);
+    sendData(temperature, humidity);
 
-    // Mode veille profonde pendant 5 minutes pour économiser la batterie
+    // Deep sleep for five minutes to save battery power
     esp_deep_sleep(5 * 60 * 1000000ULL);
 }
 ```
 
-## Résultat
+## Result
 
-Le dispositif fonctionne de manière fiable et transmet ses mesures toutes les 5 minutes.
-L'autonomie mesurée est d'environ **3 semaines** sur une seule charge.
+The device operates reliably and transmits measurements every five minutes. The measured battery life is approximately **three weeks** on a single charge.
 
-> Prochaine étape : ajouter un panneau solaire pour une autonomie illimitée.
+> Next step: add a solar panel for unlimited autonomy.
