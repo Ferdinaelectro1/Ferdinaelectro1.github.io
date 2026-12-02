@@ -7,7 +7,7 @@ const PROJETS = [
     id: "usb-oscilloscope",
     titre: "USB Oscilloscope",
     description: "A USB measurement instrument with a Qt/QML interface for data acquisition, visualization, and triggering.",
-    image: "logo_ferdinaelectro.png",
+    image: "oscilloscope.png",
     tags: ["Instrumentation", "Qt / QML", "USB"],
     lien: ""
   },
